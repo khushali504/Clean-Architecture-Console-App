@@ -1,0 +1,10 @@
+# .NET build artifacts
+bin/
+obj/
+.vs/
+TestResults/
+.idea/
+.vscode/**.crpt
+# local runtime folders
+plugins/
+exports/
